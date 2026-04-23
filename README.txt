@@ -26,6 +26,16 @@ Controls
 --------
   ESC or close window — quit
 
+Screenshots
+-----------
+screenshots/lissajous_music.png
+  X-Y Lissajous of a music/speech signal (left) with both channels
+  overlaid in the time-domain view (right). ~87 FPS.
+
+screenshots/lissajous_butterfly.png
+  Butterfly-shaped Lissajous pattern produced by a stereo tone signal
+  (left) with the corresponding time-domain waveforms (right). ~75 FPS.
+
 Notes
 -----
 - Requires a stereo (2-channel) audio input device.
